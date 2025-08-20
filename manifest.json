@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Hover Summary Test",
+  "version": "1.0",
+  "description": "Shows a random quote when hovering search results.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

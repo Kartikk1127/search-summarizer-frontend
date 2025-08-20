@@ -1,0 +1,13 @@
+#summary-popup {
+  position: absolute;
+  max-width: 350px;
+  background: yellow;
+  color: black;
+  border: 2px solid red;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 14px;
+  z-index: 999999;
+  display: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
